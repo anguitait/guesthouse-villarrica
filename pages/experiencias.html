@@ -48,6 +48,14 @@
   <meta name="twitter:title" content="Retiros y experiencias en Villarrica | Flor del Bosque">
   <meta name="twitter:description" content="Experiencias en Flor del Bosque - Retiros de bienestar, capacitaciones empresariales, deportes y aventura en la Araucanía.">
   <meta name="twitter:image" content="https://flordelbosque.cl/images/og-image.jpg">
+  <style>
+    /* Tarjetas de deportes: la clase service-item no tiene estilos en el CSS
+       general, así que se definen aquí. */
+    #deportes .service-item { padding: var(--space-8) var(--space-6); border-radius: var(--radius-lg); text-align: center; }
+    #deportes .service-item__icon { width: 88px; height: 88px; margin: 0 auto var(--space-5); display: grid; place-items: center; border-radius: 50%; background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.25); }
+    #deportes .service-item__icon svg { width: 48px; height: 48px; }
+    #deportes .service-item__title { margin-bottom: var(--space-2); }
+  </style>
 </head>
 <body>
 
@@ -88,7 +96,7 @@
     <section class="page-header">
       <div class="container">
         <h1 class="page-header__title">Retiros y experiencias</h1>
-        <p class="page-header__subtitle">Retiros, capacitaciones, cultura mapuche, turismo científico y ceremonias al aire libre. Ven a participar, no solo a observar.</p>
+        <p class="page-header__subtitle">Retiros de bienestar, capacitaciones para empresas, deportes en la Araucanía y residencia de artistas. Ven a participar, no solo a observar.</p>
       </div>
     </section>
 
@@ -175,129 +183,6 @@
       </div>
     </section>
 
-    <!-- Velada del Fuego -->
-    <section class="section section--dark section--con-filigrana" id="velada-del-fuego">
-      <img class="filigrana filigrana--sup-izq filigrana--sm filigrana--clara" src="../images/logo/isotipo-blanco.svg" alt="" aria-hidden="true">
-      <div class="container">
-        <div class="about-split scroll-reveal">
-          <div class="about-split__content">
-            <span class="overline">Ritual junto al fuego</span>
-            <h2>Velada del Fuego</h2>
-            <p class="lead">Nuestro ritual alrededor del fuego.</p>
-            <p>
-              Convocamos a la comunidad a reunirse alrededor del fuego. Música, conversación, cocina de temporada y conexión genuina con el lugar y sus personas. Abierto a huéspedes y visitantes externos.
-            </p>
-            <a href="https://wa.me/56985488233?text=Hola!%20Quiero%20consultar%20por%20la%20Velada%20del%20Fuego" class="btn btn-primary mt-8" target="_blank" rel="noopener">Consultar</a>
-          </div>
-          <div class="about-split__image">
-            <img src="../images/experiencias/domo-ceremonia.jpg" alt="Reunión nocturna alrededor del fuego en Flor del Bosque">
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Cultura Viva (Mapuche) -->
-    <section class="section section--cream section--con-filigrana" id="cultura-mapuche">
-      <img class="filigrana filigrana--inf-der filigrana--lg" src="../images/logo/isotipo-verde.svg" alt="" aria-hidden="true">
-      <div class="container">
-        <div class="about-split scroll-reveal">
-          <div class="about-split__image">
-            <img src="../images/experiencias/domo-ceremonia.jpg" alt="Experiencias de cultura mapuche en Flor del Bosque">
-          </div>
-          <div class="about-split__content">
-            <span class="overline">Territorio y cultura</span>
-            <h2>Cultura Viva</h2>
-            <p class="lead">
-              Compartimos el territorio con comunidades mapuche del sector. En Flor del Bosque trabajamos con cultoras y artesanas locales que ofrecen experiencias de transmisión cultural: relatos, tejido, gastronomía ancestral y lengua mapuzungun.
-            </p>
-            <ul style="margin: var(--space-6) 0; color: var(--text-secondary);">
-              <li>Relatos y memoria del territorio</li>
-              <li>Telar y tejido tradicional</li>
-              <li>Gastronomía ancestral</li>
-              <li>Iniciación al mapuzungun</li>
-            </ul>
-            <a href="https://wa.me/56985488233?text=Hola!%20Me%20interesan%20las%20experiencias%20de%20cultura%20mapuche" class="btn btn-outline mt-8" target="_blank" rel="noopener">Consultar experiencias</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Ciencia en el Bosque (Turismo Científico) -->
-    <section class="section section--con-filigrana" id="turismo-cientifico">
-      <img class="filigrana filigrana--sup-der" src="../images/logo/isotipo-verde.svg" alt="" aria-hidden="true">
-      <div class="container">
-        <div class="section__header section__header--center scroll-reveal">
-          <span class="overline">Turismo científico</span>
-          <h2>Ciencia en el Bosque</h2>
-          <p class="lead">Observa, registra y aprende junto a guías especialistas en un ecosistema vivo.</p>
-        </div>
-
-        <div class="grid grid--3 scroll-reveal">
-          <div class="card-room">
-            <div class="card-room__image">
-              <img src="../images/experiencias/hamaca-bosque.jpg" alt="Observación de aves">
-            </div>
-            <div class="card-room__content">
-              <span class="card-room__category">Ornitología</span>
-              <h3 class="card-room__title">Observación de Aves</h3>
-              <p class="card-room__description">Recorrido con guía ornitológico por el bosque nativo y la ribera del río.</p>
-              <a href="https://wa.me/56985488233?text=Hola!%20Quiero%20consultar%20por%20Observaci%C3%B3n%20de%20Aves" class="btn btn-outline btn-sm btn-full mt-4" target="_blank" rel="noopener">Consultar</a>
-            </div>
-          </div>
-
-          <div class="card-room">
-            <div class="card-room__image">
-              <img src="../images/hero/vista-aerea-drone.jpg" alt="Noche de astronomía">
-            </div>
-            <div class="card-room__content">
-              <span class="card-room__category">Astronomía</span>
-              <h3 class="card-room__title">Noche de Astronomía</h3>
-              <p class="card-room__description">Observación con telescopio en cielos despejados de La Araucanía.</p>
-              <a href="https://wa.me/56985488233?text=Hola!%20Quiero%20consultar%20por%20una%20Noche%20de%20Astronom%C3%ADa" class="btn btn-outline btn-sm btn-full mt-4" target="_blank" rel="noopener">Consultar</a>
-            </div>
-          </div>
-
-          <div class="card-room">
-            <div class="card-room__image">
-              <img src="../images/lugar/casa-exterior.jpg" alt="Ciencia ciudadana">
-            </div>
-            <div class="card-room__content">
-              <span class="card-room__category">Biodiversidad</span>
-              <h3 class="card-room__title">Ciencia Ciudadana</h3>
-              <p class="card-room__description">Participa en monitoreos de biodiversidad y aporta a la conservación del territorio.</p>
-              <a href="https://wa.me/56985488233?text=Hola!%20Quiero%20consultar%20por%20Ciencia%20Ciudadana" class="btn btn-outline btn-sm btn-full mt-4" target="_blank" rel="noopener">Consultar</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Bosque y Bienestar (Forest Bathing) -->
-    <section class="section section--cream section--con-filigrana" id="forest-bathing">
-      <img class="filigrana filigrana--inf-izq filigrana--sm" src="../images/logo/isotipo-verde.svg" alt="" aria-hidden="true">
-      <div class="container">
-        <div class="about-split scroll-reveal">
-          <div class="about-split__content">
-            <span class="overline">Bosque y bienestar</span>
-            <h2>Forest Bathing</h2>
-            <p class="lead">
-              El shinrin-yoku, o baño de bosque, es una práctica de atención plena en la naturaleza. Nuestros senderos por el bosque nativo, el campo y las orillas del Río Toltén son el espacio perfecto para reconectar con el ritmo lento de la naturaleza.
-            </p>
-            <ul style="margin: var(--space-6) 0; color: var(--text-secondary);">
-              <li>Caminata al Río Toltén</li>
-              <li>Sendero por el bosque nativo</li>
-              <li>Recorrido por el campo y la huerta</li>
-              <li>Avistamiento de aves en ribera</li>
-            </ul>
-            <a href="https://wa.me/56985488233?text=Hola!%20Quiero%20consultar%20por%20una%20sesi%C3%B3n%20de%20Forest%20Bathing" class="btn btn-outline mt-8" target="_blank" rel="noopener">Consultar</a>
-          </div>
-          <div class="about-split__image">
-            <img src="../images/experiencias/hamaca-bosque.jpg" alt="Baño de bosque en el bosque nativo de Flor del Bosque">
-          </div>
-        </div>
-      </div>
-    </section>
-
     <!-- Deportes -->
     <section class="section section--oliva section--con-filigrana" id="deportes">
       <img class="filigrana filigrana--sup-izq filigrana--lg filigrana--clara" src="../images/logo/isotipo-blanco.svg" alt="" aria-hidden="true">
@@ -311,9 +196,7 @@
         <div class="grid grid--4 scroll-reveal">
           <div class="service-item" style="background: rgba(29,42,34,0.22);">
             <div class="service-item__icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:48px;height:48px;">
-                <path d="M12 22s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 11.8-8 11.8z"/>
-              </svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="width:48px;height:48px;" aria-hidden="true"><circle cx="12" cy="5.5" r="1.6"/><path d="M12 8v5"/><path d="M6 8.5l12 4"/><path d="M4.8 7.3l2.4 2.4M16.8 11.3l2.4 2.4"/><path d="M3 14h18c-1.6 1.9-4.8 2.8-9 2.8S4.6 15.9 3 14z"/><path d="M2 20c1.7 0 1.7-1 3.3-1s1.7 1 3.4 1 1.6-1 3.3-1 1.7 1 3.3 1 1.7-1 3.4-1 1.6 1 3.3 1"/></svg>
             </div>
             <h4 class="service-item__title">Kayak Río Toltén</h4>
             <p class="service-item__text">Consultar</p>
@@ -321,9 +204,7 @@
 
           <div class="service-item" style="background: rgba(29,42,34,0.22);">
             <div class="service-item__icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:48px;height:48px;">
-                <path d="M14 6l-4.5 6 4.5 6H8l-4.5-6L8 6h6z"/>
-              </svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="width:48px;height:48px;" aria-hidden="true"><path d="M2.5 20.5L9 10h6l6.5 10.5z"/><path d="M9 10l1.5 2 1.5-1.5 1.5 1.5 1.5-2"/><path d="M10.5 6.5a1.8 1.8 0 0 1 2.6-2.2 2 2 0 0 1 3.6.9"/><path d="M8 20.5l2-3 2.5.8 1.5-3" stroke-dasharray="1.2 1.8"/></svg>
             </div>
             <h4 class="service-item__title">Trekking Volcán</h4>
             <p class="service-item__text">Consultar</p>
@@ -331,9 +212,7 @@
 
           <div class="service-item" style="background: rgba(29,42,34,0.22);">
             <div class="service-item__icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:48px;height:48px;">
-                <circle cx="12" cy="12" r="10"/>
-              </svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="width:48px;height:48px;" aria-hidden="true"><circle cx="5.5" cy="16.5" r="3.5"/><circle cx="18.5" cy="16.5" r="3.5"/><path d="M5.5 16.5L9.5 9.5h6.5l2.5 7"/><path d="M9.5 9.5l3 7h-7"/><path d="M12.5 16.5L16 9.5"/><path d="M8 7h3M9.5 9.5L9 7"/><path d="M16 9.5l-1-3h2.5"/></svg>
             </div>
             <h4 class="service-item__title">Bicicleta</h4>
             <p class="service-item__text">Consultar</p>
@@ -341,9 +220,7 @@
 
           <div class="service-item" style="background: rgba(29,42,34,0.22);">
             <div class="service-item__icon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:48px;height:48px;">
-                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/>
-              </svg>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" style="width:48px;height:48px;" aria-hidden="true"><path d="M2 16c1.7 0 1.7-1 3.3-1s1.7 1 3.4 1 1.6-1 3.3-1 1.7 1 3.3 1 1.7-1 3.4-1 1.6 1 3.3 1"/><path d="M2 20c1.7 0 1.7-1 3.3-1s1.7 1 3.4 1 1.6-1 3.3-1 1.7 1 3.3 1 1.7-1 3.4-1 1.6 1 3.3 1"/><path d="M8 12c-1-1.2 1-2.3 0-3.5s1-2.3 0-3.5"/><path d="M12 12c-1-1.2 1-2.3 0-3.5s1-2.3 0-3.5"/><path d="M16 12c-1-1.2 1-2.3 0-3.5s1-2.3 0-3.5"/></svg>
             </div>
             <h4 class="service-item__title">Termas</h4>
             <p class="service-item__text">Consultar</p>
