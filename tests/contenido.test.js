@@ -544,11 +544,14 @@ test('la agenda ofrece posibilidades, no horarios que no existen', () => {
     !/>\s*Reservar\s*</i.test(contenido),
     'la agenda todavía tiene botones de reservar'
   );
-  // Y sí los siete tipos de evento que pidió.
-  for (const tipo of ['cumpleaños', 'empresas', 'Despedidas',
+  // Y sí los tipos de evento que pidió.
+  for (const tipo of ['cumpleaños', 'empresas',
                       'cocina', 'yoga', 'Congresos']) {
     assert.match(ag, new RegExp(tipo, 'i'), `la agenda no ofrece ${tipo}`);
   }
+  // Las despedidas salieron en dic. 2026: las normas de la casa no las
+  // permiten, y así lo dicen las preguntas frecuentes.
+  assert.doesNotMatch(ag, /despedidas/i, 'la agenda todavía ofrece despedidas');
 });
 
 test('las experiencias no anuncian fecha ni cupos', () => {
