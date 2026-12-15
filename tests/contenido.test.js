@@ -117,10 +117,12 @@ test('ninguna ficha sigue con el placeholder de marca', () => {
   assert.ok(!alojamiento.includes('card-room__image--marca'));
 });
 
-test('el precio ya incluye desayuno, así que nadie lo ofrece aparte', () => {
+// El desayuno es opcional y cuesta $4.000 por persona (dic. 2026). Lo que
+// este test vigila es que no reaparezca el precio viejo de $5.000.
+test('nadie sigue ofreciendo el desayuno al precio viejo', () => {
   for (const h of habitaciones) {
-    assert.ok(!h.descripcion_es.includes('5.000'), `${h.id} todavía ofrece el desayuno`);
-    assert.ok(!h.descripcion_en.includes('5,000'), `${h.id} still offers breakfast`);
+    assert.ok(!h.descripcion_es.includes('5.000'), `${h.id} todavía ofrece el desayuno a $5.000`);
+    assert.ok(!h.descripcion_en.includes('5,000'), `${h.id} still offers breakfast at 5,000`);
   }
   // Las dos formas: la página en inglés escribía "CLP 5,000".
   for (const cifra of ['$5.000', '5,000']) {

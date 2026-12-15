@@ -79,8 +79,8 @@ NEGOCIO = {
         {"@type": "LocationFeatureSpecification", "name": n, "value": True}
         # "Piscina" lleva el matiz porque pages/alojamiento.html dice
         # "Temporada verano": prometerla los doce meses es una promesa que no
-        # se cumple en julio. El desayuno sí es del año entero: está incluido
-        # en la tarifa desde septiembre de 2026.
+        # se cumple en julio. El desayuno sí es del año entero, pero opcional:
+        # no va en la tarifa, se cobra aparte ($4.000 por persona, dic. 2026).
         for n in ["WiFi", "Estacionamiento", "Piscina (temporada de verano)",
                   "CoWork", "Desayuno", "Cocina compartida", "Jardín"]
     ],
