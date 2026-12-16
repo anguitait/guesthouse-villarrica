@@ -438,7 +438,11 @@
    es lo primero que tiene que estar a mano. */
 .hero {
   position: relative;
-  min-height: 88vh;
+  /* Pantalla completa: con 88vh asomaba abajo una franja de la seccion
+     siguiente, que en fondo marfil se veia como una barra blanca. El widget
+     sigue arriba del pliegue porque el contenido va centrado. */
+  min-height: 100vh;
+  min-height: 100svh;
   display: flex;
   align-items: center;
   padding: var(--space-16) var(--container-padding);
@@ -449,6 +453,84 @@
   background: var(--surface-dark);
   color: var(--text-inverse);
   overflow: hidden;
+}
+
+/* Franja en movimiento al pie del hero. Va en verde profundo y no en
+   marfil: clara, se fundiria con la seccion siguiente y volveria a parecer
+   la barra blanca. */
+.hero {
+  --alto-cinta: 3rem;
+  padding-bottom: calc(var(--space-8) + var(--alto-cinta));
+}
+
+.hero__cinta {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 2;
+  height: var(--alto-cinta);
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background: var(--brand-profundo);
+  color: var(--brand-marfil);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.hero__cinta-pista {
+  display: flex;
+  width: max-content;
+  animation: hero-cinta 60s linear infinite;
+}
+
+.hero__cinta-pista span {
+  padding-right: 0.6em;
+}
+
+@keyframes hero-cinta {
+  to { transform: translateX(-50%); }
+}
+
+/* Flecha para bajar: solo en pantallas anchas, donde el contenido va a la
+   izquierda y el centro queda libre. En celular chocaria con el widget. */
+.hero__bajar {
+  display: none;
+}
+
+@media (min-width: 1024px) {
+  .hero__bajar {
+    position: absolute;
+    left: 50%;
+    bottom: calc(var(--alto-cinta) + var(--space-6));
+    z-index: 2;
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    margin-left: -24px;
+    color: var(--brand-marfil);
+    opacity: 0.85;
+    animation: hero-bajar 2.4s ease-in-out infinite;
+  }
+
+  .hero__bajar:hover {
+    opacity: 1;
+  }
+
+  .hero__bajar svg {
+    width: 36px;
+    height: 36px;
+  }
+}
+
+@keyframes hero-bajar {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(8px); }
 }
 
 .hero__background {
